@@ -21,7 +21,7 @@ Websites, APIs, databases, cron jobs and your VPS fleet: one Go binary with the 
 <a href="docs/DOCUMENTATION.md">Documentation</a> ·
 <a href="docs/SECURITY.md">Security</a>
 
-<sub>Created by <a href="https://github.com/k4ran909">k4ran909</a> · Original repository: <a href="https://github.com/k4ran909/HooK">k4ran909/HooK</a></sub>
+<sub>Created by <a href="https://github.com/morgn404">morgn404</a> · Original repository: <a href="https://github.com/morgn404/HooK">morgn404/HooK</a></sub>
 
 <br><br>
 
@@ -86,4 +86,4 @@ For HTTPS, systemd, backups and agent options, see [Installation](docs/INSTALLAT
 
 ## Origin
 
-**HooK** was created by [k4ran909](https://github.com/k4ran909). The original repository is [github.com/k4ran909/HooK](https://github.com/k4ran909/HooK.git).
+**HooK** was created by [morgn404](https://github.com/morgn404). The original repository is [github.com/morgn404/HooK](https://github.com/morgn404/HooK.git).
